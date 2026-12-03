@@ -1678,6 +1678,73 @@ h2 em {
 	margin-top: 2.5rem;
 }
 
+/* Work groups: case studies (no link) and public repositories */
+.work-group {
+	margin-bottom: 1.2rem;
+}
+
+.project--static:hover {
+	transform: none;
+}
+
+.project--static .tags {
+	margin-bottom: 0;
+}
+
+/* Learning: course lists inside static cards */
+.course-card h3 {
+	margin-bottom: 1.1rem;
+}
+
+.course-list {
+	flex: 1;
+	display: grid;
+	align-content: start;
+	gap: 0.6rem;
+	font-size: 0.87rem;
+	line-height: 1.55;
+	color: var(--muted);
+}
+
+.course-list li {
+	position: relative;
+	padding-left: 1.05rem;
+}
+
+.course-list li::before {
+	content: "";
+	position: absolute;
+	left: 0;
+	top: 0.62em;
+	width: 5px;
+	height: 5px;
+	border-radius: 50%;
+	background: var(--iris);
+	opacity: 0.75;
+}
+
+.course-list a {
+	color: #d8ccff;
+	text-decoration: none;
+	border-bottom: 1px solid rgba(216, 204, 255, 0.25);
+	transition: color 0.3s ease, border-color 0.3s ease;
+}
+
+.course-list a:hover {
+	color: #fff;
+	border-color: rgba(255, 255, 255, 0.5);
+}
+
+.course-list small {
+	margin-left: 0.35rem;
+	font-family: var(--font-mono);
+	font-size: 0.56rem;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--faint);
+	white-space: nowrap;
+}
+
 /* --------------------------------------------------------------------------
    13. Journey
    -------------------------------------------------------------------------- */

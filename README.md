@@ -1,9 +1,9 @@
 # dawillah.com
 
-The personal website of **Edham Arief Dawillah**, a data engineer at
-[Mindvalley](https://www.mindvalley.com/), co-founder of
-[Kinabalu Coders](https://kinabalucoders.org/) and RoboNeo, based in Kota
-Kinabalu, Sabah, Malaysia.
+The personal website of **Edham Arief Dawillah**, a tech enthusiast
+(software, cloud and data) based in Kota Kinabalu, Sabah, Malaysia. Twelve years at
+[Mindvalley](https://www.mindvalley.com/), since 2014. Co-founder of
+[Kinabalu Coders](https://kinabalucoders.org/) and RoboNeo.
 
 ## Design
 
@@ -63,6 +63,35 @@ served on **dawillah.com** via `CNAME`.
 
 ## Changelog
 
+### 2026-12-03: Tech enthusiast refresh
+
+- **Positioning**: changed the hero, title, fact card, journey, contact and
+  footer copy from "Data Engineer at Mindvalley" to "Tech enthusiast · open
+  to suggestions" (software, cloud and data). The site makes no consulting
+  offer. Mindvalley is described as twelve years since 2014, with no end date.
+- **Work**: added an "At Mindvalley" group of six case-study cards (data
+  ingestion platform, Airflow 1 to 3 upgrades, GDPR and AI-assisted ops,
+  analytics event API, learning platform and accounts, video and asset
+  platform). Each card says what the platform did and what the owner
+  contributed, without internal product names. The cards are not links
+  because the repositories are private.
+- **Side projects**: removed the public-repository cards and the "All
+  repositories on GitHub" button. GitHub stays linked in the rail, the fact
+  card and the contact section.
+- **Journey**: split Mindvalley into Data Engineer (since 2019) and backend
+  engineer (2014–2019). Added a "Now: open to suggestions" entry.
+- **Stats and stack**: replaced "27 public repositories" with years at
+  Mindvalley and pull requests authored. Added BigQuery, Composer, Fivetran
+  and Ruby to the stack, marquee and JSON-LD. Removed `worksFor` and
+  `jobTitle` from the JSON-LD.
+- **Learning**: added a Learning section (05; Contact is now 06) with 20
+  selected courses in four groups: data engineering and machine learning on
+  Google Cloud (Coursera, linked to their verification pages), AI and RAG,
+  and data platforms and governance (LinkedIn Learning). Added one sentence
+  about continued learning to the About section.
+- **CSS**: added a `.work-group` label, a `.project--static` card variant
+  with no hover lift, and `.course-list` styles for the Learning cards.
+
 ### 2026-10-22: Hyperspace rebuild and cleanup
 
 - **Theme** (`8d2fb77`): replaced the Escape Velocity layout with an original
@@ -104,8 +133,9 @@ served on **dawillah.com** via `CNAME`.
 ## Content & privacy
 
 The site publishes only publicly available professional information: full name,
-email address, city, employer, community roles, social profiles and public
-repositories.
+email address, city, employer, community roles and social profiles. The Mindvalley case studies describe the owner's own work
+in general terms. They contain no internal ticket keys, private repository
+names, cost figures, review scores or colleagues' names.
 
 ## Analytics
 
